@@ -1,0 +1,7 @@
+* text=auto eol=lf
+data/classes/*/board binary
+data/classes/*/guest binary
+data/classes/*/voice binary
+data/classes/*/about.json linguist-generated
+data/voices/* binary
+*.webp binary

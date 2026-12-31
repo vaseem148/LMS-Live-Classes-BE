@@ -1,0 +1,21 @@
+[package]
+name = "sabbura-core"
+description = "What happens in a class and what stays of it: lanes, votes, marks, memory and certificates, without any network"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+publish.workspace = true
+
+[lib]
+name = "sabbura_core"
+
+[lints]
+workspace = true
+
+[dependencies]
+base64 = "0.23.1"
+ed25519-dalek = "3.0.0"
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = "1.0.157"

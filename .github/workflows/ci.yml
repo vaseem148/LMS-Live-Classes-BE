@@ -1,0 +1,65 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  CARGO_TERM_COLOR: always
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+      - uses: dtolnay/rust-toolchain@master
+        with:
+          toolchain: '1.100'
+          components: rustfmt, clippy
+      - uses: Swatinem/rust-cache@v2
+      - name: Format
+        run: cargo fmt --all --check
+      - name: Lint
+        run: cargo clippy --locked --workspace --all-targets -- -D warnings
+      - name: Tests
+        run: cargo test --locked --workspace
+
+  crowd:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+      - uses: dtolnay/rust-toolchain@master
+        with:
+          toolchain: '1.100'
+      - uses: Swatinem/rust-cache@v2
+      - name: A class with a hundred learners, late ones and broken lines
+        run: cargo run --locked --release -p sabbura-server --example crowd 100 5
+
+  docker:
+    runs-on: ubuntu-latest
+    needs: test
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - run: docker build -t sabbura .
+      - name: Kill the container in the middle of a class
+        run: |
+          docker run -d --name sabbura -p 4029:4029 sabbura
+          for _ in $(seq 1 30); do curl -fs http://localhost:4029/api/health && break; sleep 1; done
+          node scripts/class.mjs &
+          class=$!
+          sleep 8
+          docker kill sabbura
+          sleep 2
+          docker start sabbura
+          wait "$class"

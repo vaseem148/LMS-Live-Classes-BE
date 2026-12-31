@@ -1,0 +1,72 @@
+{
+ "title": "One string, many notes",
+ "long": 181528,
+ "cues": [
+  {
+   "at": 29759,
+   "hard": 1.5
+  },
+  {
+   "at": 35239,
+   "mind": {
+    "first": [
+     4,
+     2.4,
+     3.6
+    ],
+    "second": [
+     0.8,
+     0.6,
+     9
+    ],
+    "reasons": [
+     "It is half the string, so it must be half the number.",
+     "It is the same string, so it is the same note.",
+     "The short piece has less to move, so it is quicker."
+    ]
+   }
+  },
+  {
+   "at": 35239,
+   "teacher": {
+    "vote": {
+     "text": "The whole string gives 196 hertz. I press it in the middle. What do we hear?",
+     "options": [
+      "98 hertz",
+      "196 hertz",
+      "392 hertz"
+     ],
+     "right": 2
+    }
+   }
+  },
+  {
+   "at": 55239,
+   "teacher": "talk"
+  },
+  {
+   "at": 78439,
+   "teacher": "again"
+  },
+  {
+   "at": 91819,
+   "teacher": "shut"
+  },
+  {
+   "at": 131698,
+   "speaks": {
+    "voice": 0,
+    "hand": 3500,
+    "long": 3600
+   }
+  },
+  {
+   "at": 149748,
+   "hard": 1.3
+  },
+  {
+   "at": 156928,
+   "ask": "Is that why a guitar has a fret exactly in the middle?"
+  }
+ ]
+}

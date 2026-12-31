@@ -1,0 +1,72 @@
+{
+ "title": "Half of it is always lit",
+ "long": 237030,
+ "cues": [
+  {
+   "at": 54960,
+   "hard": 1.6
+  },
+  {
+   "at": 61780,
+   "mind": {
+    "first": [
+     2.4,
+     3.6,
+     4
+    ],
+    "second": [
+     0.5,
+     1.2,
+     9
+    ],
+    "reasons": [
+     "It is closest to the sun there, so it must be the brightest.",
+     "One half of it is lit, so we see a half moon.",
+     "The bright half looks at the sun, and we are on the other side."
+    ]
+   }
+  },
+  {
+   "at": 61780,
+   "teacher": {
+    "vote": {
+     "text": "The moon stands between the sun and us. What do we see of it?",
+     "options": [
+      "A full moon",
+      "A half moon",
+      "Nothing at all"
+     ],
+     "right": 2
+    }
+   }
+  },
+  {
+   "at": 80100,
+   "teacher": "talk"
+  },
+  {
+   "at": 105440,
+   "teacher": "again"
+  },
+  {
+   "at": 119240,
+   "teacher": "shut"
+  },
+  {
+   "at": 128840,
+   "speaks": {
+    "voice": 2,
+    "hand": 3500,
+    "long": 4800
+   }
+  },
+  {
+   "at": 198370,
+   "hard": 1.2
+  },
+  {
+   "at": 208950,
+   "ask": "Why does the crescent lie on its back here?"
+  }
+ ]
+}

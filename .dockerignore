@@ -1,0 +1,7 @@
+target
+state
+docs
+.git
+.github
+*.md
+.env

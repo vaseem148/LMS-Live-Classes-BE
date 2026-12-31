@@ -1,0 +1,2217 @@
+{
+ "teachers": [
+  {
+   "name": "Mariam Haddad",
+   "sign": "moon"
+  },
+  {
+   "name": "Idris Okafor",
+   "sign": "lamp"
+  },
+  {
+   "name": "Sana Iqbal",
+   "sign": "leaf"
+  },
+  {
+   "name": "Tomas Lind",
+   "sign": "spoon"
+  },
+  {
+   "name": "Leila Farouk",
+   "sign": "drum"
+  }
+ ],
+ "learners": [
+  {
+   "name": "Noor Rahman",
+   "sign": "kite",
+   "voice": 0
+  },
+  {
+   "name": "Aisha Karim",
+   "sign": "umbrella",
+   "voice": 0
+  },
+  {
+   "name": "Omar Siddiqui",
+   "sign": "lamp",
+   "voice": 2
+  },
+  {
+   "name": "Priya Nair",
+   "sign": "cup",
+   "voice": 1
+  },
+  {
+   "name": "Ravi Kumar",
+   "sign": "pear",
+   "voice": 3
+  },
+  {
+   "name": "Fatima Al Zaabi",
+   "sign": "anchor",
+   "voice": 0
+  },
+  {
+   "name": "Khalid Al Mansoori",
+   "sign": "moon",
+   "voice": 2
+  },
+  {
+   "name": "Grace Mensah",
+   "sign": "ball",
+   "voice": 1
+  },
+  {
+   "name": "Daniel Osei",
+   "sign": "kite",
+   "voice": 3
+  },
+  {
+   "name": "Mei Chen",
+   "sign": "spoon",
+   "voice": 0
+  },
+  {
+   "name": "Jun Tanaka",
+   "sign": "clock",
+   "voice": 2
+  },
+  {
+   "name": "Sofia Reyes",
+   "sign": "key",
+   "voice": 1
+  },
+  {
+   "name": "Mateo Garcia",
+   "sign": "house",
+   "voice": 3
+  },
+  {
+   "name": "Hessa Al Marri",
+   "sign": "star",
+   "voice": 0
+  },
+  {
+   "name": "Saeed Al Ketbi",
+   "sign": "key",
+   "voice": 2
+  },
+  {
+   "name": "Anjali Rao",
+   "sign": "clock",
+   "voice": 1
+  },
+  {
+   "name": "Arjun Das",
+   "sign": "drum",
+   "voice": 3
+  },
+  {
+   "name": "Yasmin Sabry",
+   "sign": "hat",
+   "voice": 0
+  },
+  {
+   "name": "Karim Mostafa",
+   "sign": "ball",
+   "voice": 2
+  },
+  {
+   "name": "Elena Petrova",
+   "sign": "moon",
+   "voice": 1
+  },
+  {
+   "name": "Ivan Horvat",
+   "sign": "apple",
+   "voice": 3
+  },
+  {
+   "name": "Amina Yusuf",
+   "sign": "bell",
+   "voice": 0
+  },
+  {
+   "name": "Bilal Sheikh",
+   "sign": "cup",
+   "voice": 2
+  },
+  {
+   "name": "Lakshmi Iyer",
+   "sign": "lamp",
+   "voice": 1
+  },
+  {
+   "name": "Suresh Babu",
+   "sign": "book",
+   "voice": 3
+  },
+  {
+   "name": "Joanna Cruz",
+   "sign": "book",
+   "voice": 0
+  },
+  {
+   "name": "Paolo Ramos",
+   "sign": "flag",
+   "voice": 2
+  },
+  {
+   "name": "Reem Al Ali",
+   "sign": "sun",
+   "voice": 1
+  },
+  {
+   "name": "Hamdan Al Falasi",
+   "sign": "bell",
+   "voice": 3
+  },
+  {
+   "name": "Chloe Martin",
+   "sign": "apple",
+   "voice": 0
+  },
+  {
+   "name": "Lucas Weber",
+   "sign": "tent",
+   "voice": 2
+  },
+  {
+   "name": "Zainab Hussain",
+   "sign": "leaf",
+   "voice": 1
+  },
+  {
+   "name": "Hassan Raza",
+   "sign": "hat",
+   "voice": 3
+  },
+  {
+   "name": "Divya Menon",
+   "sign": "drum",
+   "voice": 0
+  },
+  {
+   "name": "Vikram Shetty",
+   "sign": "boat",
+   "voice": 2
+  },
+  {
+   "name": "Maryam Tahir",
+   "sign": "cloud",
+   "voice": 1
+  },
+  {
+   "name": "Yusuf Demir",
+   "sign": "star",
+   "voice": 3
+  },
+  {
+   "name": "Ines Costa",
+   "sign": "house",
+   "voice": 0
+  },
+  {
+   "name": "Tiago Lopes",
+   "sign": "cloud",
+   "voice": 2
+  },
+  {
+   "name": "Thandi Dube",
+   "sign": "boat",
+   "voice": 1
+  },
+  {
+   "name": "Sipho Ndlovu",
+   "sign": "spoon",
+   "voice": 3
+  },
+  {
+   "name": "Salma Nasser",
+   "sign": "kite",
+   "voice": 0
+  },
+  {
+   "name": "Tariq Nasser",
+   "sign": "leaf",
+   "voice": 2
+  },
+  {
+   "name": "Keiko Mori",
+   "sign": "tent",
+   "voice": 1
+  },
+  {
+   "name": "Min-jun Park",
+   "sign": "anchor",
+   "voice": 3
+  },
+  {
+   "name": "Rania Khoury",
+   "sign": "pear",
+   "voice": 0
+  },
+  {
+   "name": "Elias Khoury",
+   "sign": "sun",
+   "voice": 2
+  },
+  {
+   "name": "Bea Santos",
+   "sign": "flag",
+   "voice": 1
+  },
+  {
+   "name": "Jomar Dizon",
+   "sign": "umbrella",
+   "voice": 3
+  },
+  {
+   "name": "Nadia Rahimi",
+   "sign": "umbrella",
+   "voice": 0
+  },
+  {
+   "name": "Farhad Rahimi",
+   "sign": "lamp",
+   "voice": 2
+  },
+  {
+   "name": "Tara Fonseka",
+   "sign": "cup",
+   "voice": 1
+  },
+  {
+   "name": "Nuwan Perera",
+   "sign": "pear",
+   "voice": 3
+  },
+  {
+   "name": "Huda Al Suwaidi",
+   "sign": "anchor",
+   "voice": 0
+  },
+  {
+   "name": "Rashid Al Suwaidi",
+   "sign": "moon",
+   "voice": 2
+  },
+  {
+   "name": "Olga Novak",
+   "sign": "ball",
+   "voice": 1
+  },
+  {
+   "name": "Pavel Novak",
+   "sign": "kite",
+   "voice": 3
+  },
+  {
+   "name": "Samira Aziz",
+   "sign": "spoon",
+   "voice": 0
+  },
+  {
+   "name": "Imran Aziz",
+   "sign": "clock",
+   "voice": 2
+  },
+  {
+   "name": "Devi Pillai",
+   "sign": "key",
+   "voice": 1
+  },
+  {
+   "name": "Ganesh Pillai",
+   "sign": "house",
+   "voice": 3
+  }
+ ],
+ "courses": [
+  {
+   "slug": "moon",
+   "title": "The moon and the sky",
+   "line": "Why it grows and shrinks, and why it sometimes turns red.",
+   "teacher": 0,
+   "pass": 70,
+   "heard": 80,
+   "slots": [
+    [
+     0,
+     1080,
+     45
+    ],
+    [
+     3,
+     1170,
+     45
+    ]
+   ],
+   "lessons": [
+    {
+     "title": "Half of it is always lit",
+     "body": "The moon makes no light of its own. It is a ball of grey rock, and the sun shines on it, just as it shines on the earth. So at every moment one half of the moon is bright and the other half is dark. That never changes.\n\n! 1 | The sun is on the left. In the ring you see the moon from far above, and next to it what somebody on the earth sees.\n\nWhat changes is where we stand. The moon goes around us once a month. When it is on the same side as the sun, we look at its dark half, and there is nothing to see: *new moon*. When it is on the other side, we look straight at the bright half: *full moon*. In between we see the bright half from the side.\n\n# Growing or shrinking?\nIn the evenings after new moon a thin crescent stands in the west. Every evening it is a little thicker. This is the *waxing* moon. After full moon it gets thinner again, night after night, and rises later and later. This is the *waning* moon.\n\n= The dark part of the moon is not a shadow of the earth. It is simply the side on which it is night.\n",
+     "script": "moon",
+     "questions": [
+      {
+       "text": "How much of the moon does the sun light up at first quarter?",
+       "kind": "one",
+       "options": [
+        "Half of it",
+        "A quarter of it",
+        "Only the part that we can see",
+        "Nothing, the earth is in between"
+       ],
+       "right": 0,
+       "why": "It is always half. At first quarter we see one half of the bright half, which is a quarter of the whole ball. That is where the name comes from."
+      },
+      {
+       "text": "Put them in the order in which they come, beginning with new moon.",
+       "kind": "order",
+       "items": [
+        "Waxing crescent",
+        "First quarter",
+        "Waxing gibbous",
+        "Full moon",
+        "Last quarter"
+       ],
+       "why": "From new to full moon it takes about two weeks, and two more until it is new again."
+      },
+      {
+       "text": "Where in the ring is the moon when we cannot see it?",
+       "kind": "place",
+       "chart": "moon",
+       "x": 23,
+       "y": 35,
+       "within": 8,
+       "why": "On the side of the sun. Its dark half looks at us, and it is in the sky together with the sun."
+      }
+     ]
+    },
+    {
+     "title": "Twenty-nine and a half days",
+     "body": "From one new moon to the next it takes 29 and a half days. But if you watch the moon against the stars, it is back at the same star after only 27 days and 8 hours. Where do the other two days come from?\n\nThe earth has moved in the meantime. While the moon went around us once, we went a twelfth of the way around the sun. So the sun stands in another direction now, and the moon needs two more days to catch up with it.\n\n= Against the stars: 27.3 days. From new moon to new moon: 29.5 days.\n\n# A calendar in the sky\nHalf a day is a problem for a calendar, because a month needs whole days. The months of the Islamic calendar follow the moon, so they have 29 or 30 days. A new month begins when somebody has seen the first thin crescent, low in the west, shortly after sunset. If nobody can see it on the evening of the 29th day, the month gets a 30th.\n\nTwelve such months are 354 days. That is eleven days less than a year, and this is why Ramadan comes about eleven days earlier every year.\n",
+     "questions": [
+      {
+       "text": "How many days are there from one full moon to the next? One decimal is enough.",
+       "kind": "number",
+       "right": 29.5,
+       "within": 0.3,
+       "unit": "days",
+       "why": "Exactly it is 29.53 days on average."
+      },
+      {
+       "text": "Why is this longer than one trip around the earth?",
+       "kind": "one",
+       "options": [
+        "The earth has moved on around the sun",
+        "The moon slows down at full moon",
+        "The earth turns around itself",
+        "The moon stops at both ends"
+       ],
+       "right": 0,
+       "why": "After one trip the moon is back at the same star, but the sun is no longer in the same direction."
+      },
+      {
+       "text": "In which direction do you look for the first crescent after sunset?",
+       "kind": "word",
+       "right": [
+        "west",
+        "in the west",
+        "western"
+       ],
+       "why": "It is close to the sun in the sky, so it goes down shortly after it, in the west."
+      }
+     ]
+    },
+    {
+     "title": "The side we never see",
+     "body": "Look at the full moon tonight and again in a year. The same dark plains are at the same places. The moon always shows us the same side.\n\n! 3 | The dark plains are old lava. People who looked up first took them for seas, and they are still called that: Sea of Rain, Sea of Tranquility.\n\nThis does not mean that it does not turn. It turns around itself *exactly once* while it goes around us once. Try it: walk around a chair and keep your nose towards it. When you are back, you have turned around once as well.\n\n# No accident\nThe earth pulls a little harder on the near side of the moon than on the far side. Over a very long time this has slowed the moon down, until it turned just as fast as it goes around. Most large moons in the solar system do the same with their planets.\n\nThe far side is not dark. It has day and night like the near one, two weeks each. Only nobody had ever seen it before 1959, when a Soviet probe flew around the moon and sent the first blurred pictures.\n",
+     "questions": [
+      {
+       "text": "Does the moon turn around itself?",
+       "kind": "one",
+       "options": [
+        "Yes, once a month",
+        "No, or we would see the other side",
+        "Yes, once a day",
+        "Only when it is new"
+       ],
+       "right": 0,
+       "why": "Once around itself and once around us in the same time. This is why the same side always looks at us."
+      },
+      {
+       "text": "What is true for the far side of the moon?",
+       "kind": "many",
+       "options": [
+        "The sun shines there for two weeks at a time",
+        "It was first photographed in 1959",
+        "It is always dark there",
+        "We see it at new moon"
+       ],
+       "right": [
+        0,
+        1
+       ],
+       "why": "People often call it the dark side. But at new moon the sun shines on all of it, only we cannot see it."
+      },
+      {
+       "text": "What are the dark plains on the moon?",
+       "kind": "one",
+       "options": [
+        "Old lava",
+        "Water",
+        "Shadows of mountains",
+        "Forests"
+       ],
+       "right": 0,
+       "why": "They were filled by lava more than three billion years ago, and they are darker than the highlands around them."
+      }
+     ]
+    },
+    {
+     "title": "When the earth gets in the way",
+     "body": "Behind the earth there is a long shadow in space. It points away from the sun, and it is a little longer than three times the way to the moon. When the full moon goes through it, we see a *lunar eclipse*.\n\n! 2 | The shadow of the earth. In the dark cone in the middle there is no direct sunlight at all.\n\n# Why not every month?\nThe path of the moon is tilted by five degrees. That does not sound like much, but at the distance of the moon it is enough: most full moons pass above or below the shadow. Two or three times a year the path is right, and then something can happen.\n\n# Why red?\nIn the middle of the shadow the moon does not go black. It glows like copper. A little sunlight bends through the air around the earth, and on its long way through the air the blue is scattered in all directions. What is left is red. You see the light of all sunrises and sunsets of the earth at once.\n\nWhen the moon gets between the sun and us, it is the other way round. That is a *solar eclipse*, and it can only happen at new moon.\n",
+     "questions": [
+      {
+       "text": "At which moon can there be a lunar eclipse?",
+       "kind": "one",
+       "options": [
+        "Only at full moon",
+        "Only at new moon",
+        "At every moon",
+        "Only at a half moon"
+       ],
+       "right": 0,
+       "why": "The earth has to be between the sun and the moon. Then the moon is opposite the sun, and that is full moon."
+      },
+      {
+       "text": "Why is there no eclipse at every full moon?",
+       "kind": "one",
+       "options": [
+        "The path of the moon is tilted",
+        "The earth's shadow is too short",
+        "The moon is too small",
+        "Clouds are in the way"
+       ],
+       "right": 0,
+       "why": "By five degrees. Most of the time the moon passes above or below the shadow."
+      },
+      {
+       "text": "Which colour does the moon have in the middle of the shadow?",
+       "kind": "word",
+       "right": [
+        "red",
+        "copper",
+        "dark red",
+        "reddish",
+        "orange"
+       ],
+       "why": "Red light gets through the air around the earth. The blue is scattered on the way."
+      }
+     ]
+    },
+    {
+     "title": "The moon pulls the sea",
+     "body": "Go to the beach in the morning, put a stick into the sand at the edge of the water, and come back in the afternoon. The stick stands dry, or it is under water. In Dubai the sea rises and falls by something like one and a half metres on such a day.\n\nThe moon does this. It pulls at the earth, and at the side that is nearer it pulls a little harder. The water there rises towards it. On the opposite side it pulls less, and the water is left behind. So there are *two* hills of water, and the earth turns through both of them every day.\n\n= Two high tides in 24 hours and 50 minutes.\n\nThe 50 minutes are there because the moon has moved on when the earth has turned once.\n\n# Spring and neap\nThe sun pulls as well, about half as strongly. When sun, moon and earth stand in one line, at full moon and at new moon, both pull together. The tides are high then. Sailors call them *spring tides*, although they have nothing to do with spring. At the two quarters sun and moon pull across each other, and the tides are small: *neap tides*.\n",
+     "questions": [
+      {
+       "text": "How many high tides are there in a day, usually?",
+       "kind": "number",
+       "right": 2,
+       "within": 0,
+       "unit": "",
+       "why": "One on the side of the moon, and one on the opposite side."
+      },
+      {
+       "text": "What belongs together?",
+       "kind": "pairs",
+       "left": [
+        "Spring tide",
+        "Neap tide",
+        "High tide here"
+       ],
+       "right": [
+        "Full moon or new moon",
+        "First or last quarter",
+        "Moon above us, or on the other side"
+       ],
+       "why": "In one line sun and moon pull together. At right angles they pull against each other."
+      },
+      {
+       "text": "Tomorrow, high tide will be …",
+       "kind": "one",
+       "options": [
+        "About 50 minutes later",
+        "At the same time",
+        "About 50 minutes earlier",
+        "Twelve hours later"
+       ],
+       "right": 0,
+       "why": "The moon has moved on, and the earth has to turn a little further to get under it again."
+      }
+     ]
+    }
+   ],
+   "final": [
+    {
+     "text": "Somebody sees a half moon high in the south at sunset. Which moon is it?",
+     "kind": "one",
+     "options": [
+      "First quarter",
+      "Last quarter",
+      "Full moon",
+      "New moon"
+     ],
+     "right": 0,
+     "why": "At first quarter the moon is 90 degrees behind the sun, so it is highest when the sun goes down."
+    },
+    {
+     "text": "The full moon rises …",
+     "kind": "one",
+     "options": [
+      "When the sun goes down",
+      "At noon",
+      "At midnight",
+      "When the sun rises"
+     ],
+     "right": 0,
+     "why": "It is opposite the sun. One comes up in the east while the other goes down in the west."
+    },
+    {
+     "text": "How many days does the moon need for one trip around the earth, against the stars?",
+     "kind": "number",
+     "right": 27.3,
+     "within": 0.4,
+     "unit": "days",
+     "why": "27 days and 8 hours."
+    },
+    {
+     "text": "At which of these can sun, earth and moon stand in one line?",
+     "kind": "many",
+     "options": [
+      "New moon",
+      "Full moon",
+      "First quarter",
+      "Last quarter"
+     ],
+     "right": [
+      0,
+      1
+     ],
+     "why": "At the quarters they form a right angle."
+    },
+    {
+     "text": "An astronaut stands in the middle of the near side of the moon at new moon. What does the astronaut see?",
+     "kind": "one",
+     "options": [
+      "A full earth in a dark sky",
+      "No earth at all",
+      "A thin crescent of the earth",
+      "The sun"
+     ],
+     "right": 0,
+     "why": "The phases of the earth are the other way round. At new moon the whole day side of the earth looks at the moon."
+    },
+    {
+     "text": "Tap on the full moon in the ring.",
+     "kind": "place",
+     "chart": "moon",
+     "x": 77,
+     "y": 35,
+     "within": 8,
+     "why": "It is opposite the sun, so we look at its bright half."
+    },
+    {
+     "text": "Put them in order, the shortest time first.",
+     "kind": "order",
+     "items": [
+      "From one high tide to the next",
+      "One day on the earth",
+      "The moon around the earth",
+      "From new moon to new moon",
+      "One year"
+     ],
+     "why": "About 12 hours, 24 hours, 27.3 days, 29.5 days, 365 days."
+    },
+    {
+     "text": "Why does the moon look red during an eclipse?",
+     "kind": "one",
+     "options": [
+      "Sunlight comes through the air around the earth",
+      "The moon is hot",
+      "Fire on the earth shines on it",
+      "The dark plains are red"
+     ],
+     "right": 0,
+     "why": "The air scatters the blue light away and lets the red through."
+    }
+   ]
+  },
+  {
+   "slug": "palm",
+   "title": "The date palm",
+   "line": "Feet in the water, head in the fire.",
+   "teacher": 2,
+   "pass": 70,
+   "heard": 80,
+   "slots": [
+    [
+     4,
+     1020,
+     45
+    ]
+   ],
+   "lessons": [
+    {
+     "title": "A tree that is not a tree",
+     "body": "Cut an oak, and you find rings, one for every year. Cut a palm, and there are none. Its trunk is a bundle of thousands of fibres, like a thick rope. It does not get thicker from year to year. A palm first grows as wide as it will ever be, and only then does it grow up.\n\n! 1 | The date palm. Everything that grows comes from one place, in the middle of the crown.\n\nA palm has no branches either. What looks like branches are leaves, up to five metres long. At the very top, deep between the youngest leaves, sits the *heart*. It is the only place at which a palm can grow.\n\n= An oak has a thousand buds. A palm has one.\n\nIf the heart dies, because of frost, because of a beetle or because somebody has cut it out to eat it, the whole palm dies. This is why the red palm weevil is such a danger. Its grubs eat their way through the trunk up to the heart, and from outside nobody notices it for months.\n\nBotanically a palm is closer to grass and wheat than to an oak.\n",
+     "questions": [
+      {
+       "text": "How do you find out how old a palm is?",
+       "kind": "one",
+       "options": [
+        "Not from rings, it has none",
+        "By counting the rings",
+        "By measuring how thick it is",
+        "By counting its branches"
+       ],
+       "right": 0,
+       "why": "The trunk keeps its width, and there are no rings. The scars of old leaves give a rough idea."
+      },
+      {
+       "text": "Tap on the place where the palm grows.",
+       "kind": "place",
+       "chart": "palm",
+       "x": 47,
+       "y": 27,
+       "within": 7,
+       "why": "The heart sits in the middle of the crown. There is no other bud."
+      },
+      {
+       "text": "Which plant is the closest relative?",
+       "kind": "one",
+       "options": [
+        "Wheat",
+        "Oak",
+        "Rose",
+        "Pine"
+       ],
+       "right": 0,
+       "why": "Palms and grasses come out of the seed with one leaf only."
+      }
+     ]
+    },
+    {
+     "title": "Feet in the water, head in the fire",
+     "body": "This is how an Arabic saying describes where a palm likes to stand. It loves heat. At 50 degrees in the shade, when other trees drop their leaves, a date palm goes on growing. But it is no cactus. It needs water, and a lot of it.\n\n! 1 | Most of the roots are in the upper two metres. A few of them go much deeper and look for water.\n\nOn a hot day in July a full-grown palm drinks well over a hundred litres. In an oasis it finds them in the ground. On a farm they come drop by drop through a hose to its foot, in the evening, so that the sun does not get them first.\n\n# Water that others cannot drink\nA palm can live with water that has as much salt in it as would kill most other plants. This does not mean that it likes it. With salty water it bears fewer dates, and smaller ones.\n\n= In the shade of the palms grow lemons, under them vegetables, and under those clover for the goats.\n\nThis is how an oasis works. The palms are its roof. Under this roof it is up to ten degrees cooler than outside, and many things grow there that would burn in the open sun.\n",
+     "questions": [
+      {
+       "text": "A palm drinks 120 litres a day in July. How many cubic metres does it need in 30 days?",
+       "kind": "number",
+       "right": 3.6,
+       "within": 0.05,
+       "unit": "m³",
+       "why": "3,600 litres, and 1,000 litres are one cubic metre."
+      },
+      {
+       "text": "Why do farmers water in the evening?",
+       "kind": "one",
+       "options": [
+        "Less water dries up on the way",
+        "The water is warmer then",
+        "Palms sleep during the day",
+        "It is cheaper"
+       ],
+       "right": 0,
+       "why": "In the sun a large part would be gone before it reaches the roots."
+      },
+      {
+       "text": "What is true?",
+       "kind": "many",
+       "options": [
+        "A palm stands salty water better than most plants",
+        "A palm gives shade to other plants",
+        "A palm needs no water, like a cactus",
+        "Heat makes a palm drop its leaves"
+       ],
+       "right": [
+        0,
+        1
+       ],
+       "why": "It loves heat, but only as long as its feet are wet."
+      }
+     ]
+    },
+    {
+     "title": "Two kinds of palms",
+     "body": "Date palms are male or female. Only the female ones bear dates, and only if pollen from a male one gets to their flowers.\n\nThe wind could do it. But then every second palm on the farm would have to be a male one that bears nothing. So people do it by hand, for more than four thousand years now. You can see it on stone pictures from Mesopotamia.\n\n# How it is done\n- In early spring the male flowers open. They are cut and dried in the shade.\n- A climber goes up into every female palm with a rope around the waist.\n- A few strands of male flowers are tied upside down into the female ones, or the pollen is dusted over them.\n- This has to happen within a few days after the female flowers have opened.\n\n= One male palm is enough for about fifty female ones.\n\nA palm that nobody has visited still makes fruits, but they stay small and have no stone and no taste. Nobody can sell them. So the climber decides in March about the harvest in August.\n",
+     "questions": [
+      {
+       "text": "A farmer has 200 female palms. How many male ones are needed?",
+       "kind": "one",
+       "options": [
+        "About 4",
+        "About 200",
+        "About 100",
+        "None"
+       ],
+       "right": 0,
+       "why": "One is enough for about fifty."
+      },
+      {
+       "text": "What happens first?",
+       "kind": "order",
+       "items": [
+        "The male flowers are cut and dried",
+        "The female flowers open",
+        "Pollen is brought up by a climber",
+        "The fruits grow"
+       ],
+       "why": "The pollen has to be ready before the female flowers open, because there are only a few days."
+      },
+      {
+       "text": "What does a palm get from the climber in spring?",
+       "kind": "word",
+       "right": [
+        "pollen"
+       ],
+       "why": "Without it there are no dates worth picking."
+      }
+     ]
+    },
+    {
+     "title": "From green to brown",
+     "body": "In half a year a date goes through four ages, and each of them has a name in Arabic that is used all over the world.\n\n! 2 | Four ages of one fruit, from June to September.\n\n- *Kimri*: green, hard and bitter. Nobody eats it.\n- *Khalal*: grown up, yellow or red, crisp like an apple. Some kinds are eaten like this.\n- *Rutab*: it gets soft and brown from the tip on, and very sweet. It has to be eaten within days.\n- *Tamr*: dry and wrinkled. It keeps for years.\n\n= The more water goes, the longer it lasts.\n\nA fresh rutab is more than one third water. In tamr there is less than one fifth, and three quarters of it is sugar. Bacteria cannot live in that. For people who crossed the desert this was the perfect food: it does not spoil, it is light, and a handful is a meal.\n\nNot all dates of a bunch ripen on the same day. Good farms pick them one by one, and climb up to the same palm five or six times.\n",
+     "questions": [
+      {
+       "text": "From the youngest to the oldest.",
+       "kind": "order",
+       "items": [
+        "Kimri",
+        "Khalal",
+        "Rutab",
+        "Tamr"
+       ],
+       "why": "Green, yellow or red, soft, dry."
+      },
+      {
+       "text": "Why do dry dates keep for years?",
+       "kind": "one",
+       "options": [
+        "There is too little water in them for bacteria",
+        "They are sour",
+        "They are cooked",
+        "Their skin is thick"
+       ],
+       "right": 0,
+       "why": "Three quarters sugar and almost no water. Honey keeps for the same reason."
+      },
+      {
+       "text": "Tap on the date that is called rutab.",
+       "kind": "place",
+       "chart": "palm",
+       "x": 61,
+       "y": 85,
+       "within": 7,
+       "why": "Half soft and brown, half still yellow."
+      }
+     ]
+    },
+    {
+     "title": "Children and stones",
+     "body": "You can put the stone of a date into the ground, and with luck a palm will grow. But which one? Half of them are male and bear nothing. And the others give dates that nobody knows, because every stone is a new mix, like a child of two parents.\n\n! 1 | At the foot of a young palm grow the offshoots.\n\nSo farmers do something else. In its first years a palm makes *offshoots* at its foot, small palms with roots of their own. They are cut off with a sharp iron and planted. Each of them is a copy of its mother: the same kind, the same taste, and always female if the mother was.\n\n= Every Khalas palm is a piece of the first Khalas palm.\n\n# Nothing is thrown away\nThe leaves were walls and roofs. Such houses are called *arish*, and in Dubai people lived in them until the middle of the last century, because the wind blows through them. The fibres around the trunk become ropes. The trunk becomes a beam or a bridge over a canal, and the stones, crushed, food for camels.\n",
+     "questions": [
+      {
+       "text": "Somebody wants more palms of the same kind. What do they plant?",
+       "kind": "one",
+       "options": [
+        "Offshoots",
+        "Stones",
+        "Leaves",
+        "Flowers"
+       ],
+       "right": 0,
+       "why": "They are copies. A stone gives a new kind, and every second one is male."
+      },
+      {
+       "text": "What becomes what?",
+       "kind": "pairs",
+       "left": [
+        "Leaves",
+        "Fibres",
+        "Trunk",
+        "Stones"
+       ],
+       "right": [
+        "Walls and roofs",
+        "Ropes",
+        "Beams",
+        "Food for animals"
+       ],
+       "why": "In an oasis there was hardly anything that did not come from a palm."
+      },
+      {
+       "text": "What is a house made of palm leaves called?",
+       "kind": "word",
+       "right": [
+        "arish",
+        "areesh",
+        "barasti"
+       ],
+       "why": "The wind goes through its walls, and that cools."
+      }
+     ]
+    }
+   ],
+   "final": [
+    {
+     "text": "How many growing points does a date palm have?",
+     "kind": "number",
+     "right": 1,
+     "within": 0,
+     "unit": "",
+     "why": "The heart, at the top. If it dies, the palm dies."
+    },
+    {
+     "text": "Which age of the date keeps the longest?",
+     "kind": "one",
+     "options": [
+      "Tamr",
+      "Rutab",
+      "Khalal",
+      "Kimri"
+     ],
+     "right": 0,
+     "why": "It has the least water."
+    },
+    {
+     "text": "What does a female palm need for good dates?",
+     "kind": "many",
+     "options": [
+      "Pollen of a male palm",
+      "Water at its roots",
+      "Frost in winter",
+      "Another palm of the same kind"
+     ],
+     "right": [
+      0,
+      1
+     ],
+     "why": "And heat, of which there is enough here."
+    },
+    {
+     "text": "The leaves of a palm are often called branches. Why is that wrong?",
+     "kind": "one",
+     "options": [
+      "They grow directly from the heart and have no buds",
+      "They are too short",
+      "They are green",
+      "They fall off in autumn"
+     ],
+     "right": 0,
+     "why": "A branch grows on, and carries new buds. A leaf does not."
+    },
+    {
+     "text": "A palm bears 80 kg of dates a year. How many tonnes do 250 palms bear?",
+     "kind": "number",
+     "right": 20,
+     "within": 0.1,
+     "unit": "t",
+     "why": "80 times 250 is 20,000 kilograms."
+    },
+    {
+     "text": "What is the red palm weevil?",
+     "kind": "one",
+     "options": [
+      "A beetle whose grubs eat the trunk",
+      "A kind of date",
+      "A disease of the leaves",
+      "A tool for climbing"
+     ],
+     "right": 0,
+     "why": "From outside one sees it only when it is too late."
+    },
+    {
+     "text": "From top to bottom in an oasis.",
+     "kind": "order",
+     "items": [
+      "Palms",
+      "Lemon trees",
+      "Vegetables",
+      "Roots"
+     ],
+     "why": "Three floors, one above the other, and the palms are the roof."
+    },
+    {
+     "text": "A stone of a Khalas date is planted. What grows?",
+     "kind": "one",
+     "options": [
+      "Nobody knows, and perhaps a male palm",
+      "A Khalas palm",
+      "Nothing at all",
+      "A palm without dates in any case"
+     ],
+     "right": 0,
+     "why": "Only an offshoot is a copy."
+    }
+   ]
+  },
+  {
+   "slug": "electricity",
+   "title": "Electricity at home",
+   "line": "What happens between the socket and the lamp.",
+   "teacher": 1,
+   "pass": 70,
+   "heard": 80,
+   "slots": [
+    [
+     1,
+     1110,
+     45
+    ]
+   ],
+   "lessons": [
+    {
+     "title": "What flows in a wire",
+     "body": "A copper wire is full of tiny charged particles, the *electrons*. They are there all the time, also when the wire lies in a drawer. When you connect the wire to a battery and a lamp, they begin to move, all in the same direction. That is an electric current.\n\n! 1 | Only a closed ring works. The switch opens it at one place, and everything stops at once.\n\n# Slow and fast\nThe electrons themselves are slow. In the cable of a lamp they move less than a millimetre in a second. And still the lamp is on at once, because the wire is full already. Think of a garden hose that is filled with water: open the tap, and it comes out at the other end immediately, although that is not the water from the tap.\n\n= Current is measured in *amperes* (A). A phone charger draws about 2 A, a kettle 10 A.\n\nIt is the same current everywhere in a simple ring. The lamp does not use up any electrons. What it takes from them is energy.\n",
+     "questions": [
+      {
+       "text": "The lamp in a simple ring is on. Where is the current larger?",
+       "kind": "one",
+       "options": [
+        "It is the same everywhere",
+        "Before the lamp",
+        "Behind the lamp",
+        "At the switch"
+       ],
+       "right": 0,
+       "why": "Nothing gets lost on the way. What goes into the lamp comes out of it as well."
+      },
+      {
+       "text": "Why is the lamp on at once, although electrons are slow?",
+       "kind": "one",
+       "options": [
+        "The wire is full of them already",
+        "They are as fast as light",
+        "The switch pushes them",
+        "The lamp stores them"
+       ],
+       "right": 0,
+       "why": "All of them start at the same moment, also those in the lamp."
+      },
+      {
+       "text": "In which unit do we measure current?",
+       "kind": "word",
+       "right": [
+        "ampere",
+        "amperes",
+        "amp",
+        "amps",
+        "A"
+       ],
+       "why": "One ampere is about six billion billion electrons in every second."
+      }
+     ]
+    },
+    {
+     "title": "Push, flow and resistance",
+     "body": "Three numbers describe every circuit, and one line holds them together.\n\n- *Voltage* is the push. It is measured in volts (V). A small battery has 1.5 V, a socket in Dubai has 230 V.\n- *Current* is how much flows. It is measured in amperes (A).\n- *Resistance* is how hard it is to get through. It is measured in ohms (Ω).\n\nMore push, more flow. More resistance, less flow. This is Ohm's law:\n\n= Voltage = current × resistance, or V = I × R\n\n# An example\nA lamp has a resistance of 460 Ω and is plugged into a socket with 230 V. How much current flows? 230 divided by 460 is 0.5. So it is half an ampere.\n\nA thin wire has more resistance than a thick one, just as a thin straw is harder to drink through. A long wire has more than a short one. And copper has much less than iron, which is why there is copper in your walls.\n",
+     "questions": [
+      {
+       "text": "A heater of 46 Ω is plugged into 230 V. How many amperes flow?",
+       "kind": "number",
+       "right": 5,
+       "within": 0.01,
+       "unit": "A",
+       "why": "230 divided by 46 is 5."
+      },
+      {
+       "text": "What makes the resistance of a wire larger?",
+       "kind": "many",
+       "options": [
+        "Making it longer",
+        "Making it thinner",
+        "Making it thicker",
+        "Taking iron instead of copper"
+       ],
+       "right": [
+        0,
+        1,
+        3
+       ],
+       "why": "Long, thin and made of a poor conductor: like a long, thin straw."
+      },
+      {
+       "text": "Which unit belongs to what?",
+       "kind": "pairs",
+       "left": [
+        "Voltage",
+        "Current",
+        "Resistance",
+        "Power"
+       ],
+       "right": [
+        "Volt",
+        "Ampere",
+        "Ohm",
+        "Watt"
+       ],
+       "why": "All four are named after people: Volta, Ampère, Ohm and Watt."
+      }
+     ]
+    },
+    {
+     "title": "Why a fuse blows",
+     "body": "Current makes a wire warm. In a kettle this is what you want. In the wall it is not.\n\nHow much heat a machine makes is called its *power*, measured in watts (W):\n\n= Power = voltage × current, or P = V × I\n\nA kettle of 2,300 W at 230 V draws 10 A. A second one draws another 10 A. If both hang on one thin extension cord, 20 A go through a cable that was made for 13. It gets hot inside, where nobody sees it.\n\n# A wire that sacrifices itself\nA *fuse* is a very short, very thin wire in the way of the current. When there is too much, it melts first, before anything else gets hot. The ring is open and nothing flows any more.\n\n! 3 | The same fuse, before and after.\n\n! 4 | In the plugs that we use here there is a fuse in every one of them.\n\nIn the box in your hall there are *circuit breakers*. They do the same job, but they are switches, and you can put them back. First find out why it has happened, though. A fuse that blows is not broken. It has done its work.\n",
+     "script": "fuse",
+     "questions": [
+      {
+       "text": "A hair dryer has 1,840 W and runs at 230 V. How many amperes does it draw?",
+       "kind": "number",
+       "right": 8,
+       "within": 0.05,
+       "unit": "A",
+       "why": "1,840 divided by 230 is 8."
+      },
+      {
+       "text": "A fuse of 3 A blows again and again. What do you do?",
+       "kind": "one",
+       "options": [
+        "Look for the fault",
+        "Put in one of 13 A",
+        "Put in a piece of wire",
+        "Press it in harder"
+       ],
+       "right": 0,
+       "why": "A stronger fuse only lets more current through until something else melts."
+      },
+      {
+       "text": "Which of these belong on a cord for 13 A at the same time? 230 V.",
+       "kind": "many",
+       "options": [
+        "A lamp of 10 W",
+        "A phone charger of 25 W",
+        "A laptop of 90 W",
+        "Two kettles of 2,300 W"
+       ],
+       "right": [
+        0,
+        1,
+        2
+       ],
+       "why": "The first three together draw about half an ampere. The two kettles draw 20."
+      }
+     ]
+    },
+    {
+     "title": "Three pins",
+     "body": "Take a plug apart (one that is not in the wall) and you find three wires.\n\n! 4 | A plug as it is used in the Emirates, opened.\n\n- The *live* wire is brown. The push comes from here.\n- The *neutral* wire is blue. The current goes back through it.\n- The *earth* wire is green and yellow. Normally nothing flows in it at all.\n\n# What the third one is for\nImagine that the live wire comes loose inside a washing machine and touches the metal. The whole machine is now at 230 V, and waits for somebody to touch it. With the earth wire, the current has a short way into the ground at once. It is so large that the fuse blows. The machine is dead before anybody gets hurt.\n\n# The quick one\nThere is a switch in the box called *residual current device*. It compares what goes out with what comes back. If only 30 thousandths of an ampere are missing, they must be going somewhere else, perhaps through a person. It switches off within a few hundredths of a second. Press its test button twice a year.\n",
+     "questions": [
+      {
+       "text": "Which colour is which wire?",
+       "kind": "pairs",
+       "left": [
+        "Brown",
+        "Blue",
+        "Green and yellow"
+       ],
+       "right": [
+        "Live",
+        "Neutral",
+        "Earth"
+       ],
+       "why": "Two colours for the most important one, so that also those who see colours differently can find it."
+      },
+      {
+       "text": "Tap on the fuse in the plug.",
+       "kind": "place",
+       "chart": "electricity",
+       "x": 68,
+       "y": 78,
+       "within": 8,
+       "why": "It sits in the way of the live wire, so that nothing behind it can draw too much."
+      },
+      {
+       "text": "How much flows in the earth wire when everything is all right?",
+       "kind": "one",
+       "options": [
+        "Nothing",
+        "Half of the current",
+        "As much as in the live wire",
+        "13 A"
+       ],
+       "right": 0,
+       "why": "It only has work to do when something is broken."
+      }
+     ]
+    },
+    {
+     "title": "What it costs",
+     "body": "Your electricity bill does not count volts or amperes. It counts energy, in *kilowatt-hours* (kWh). One kilowatt-hour is what a machine of 1,000 W uses in one hour.\n\n= Energy = power × time\n\n# Three examples\n- An air conditioner of 1.5 kW that runs for 8 hours: 12 kWh.\n- A lamp of 8 W that burns for 5 hours every evening of a month: 1.2 kWh.\n- An old lamp of 60 W, just as bright, for the same time: 9 kWh.\n\nIn a hot country cooling is by far the largest part of the bill. One degree warmer on the thermostat saves more than all your lamps together.\n\n# The small ones that never sleep\nA box under the television that draws 10 W all day and all night does not look like much. But a year has 8,760 hours. That makes almost 88 kWh, as much as the air conditioner in our example uses in a week.\n",
+     "questions": [
+      {
+       "text": "An oven of 2 kW runs for one and a half hours. How many kilowatt-hours is that?",
+       "kind": "number",
+       "right": 3,
+       "within": 0.01,
+       "unit": "kWh",
+       "why": "2 times 1.5."
+      },
+      {
+       "text": "Which uses the most in a day? The largest first.",
+       "kind": "order",
+       "items": [
+        "Air conditioner, 1.5 kW for 8 hours",
+        "Oven, 2 kW for 1 hour",
+        "Laptop, 60 W for 8 hours",
+        "Phone charger, 10 W for 2 hours"
+       ],
+       "why": "12 kWh, 2 kWh, about half a kWh, and a fiftieth of one."
+      },
+      {
+       "text": "What does a kilowatt-hour measure?",
+       "kind": "one",
+       "options": [
+        "Energy",
+        "Power",
+        "Current",
+        "Time"
+       ],
+       "right": 0,
+       "why": "Power is how fast energy is used. Multiplied by the time, it is how much."
+      }
+     ]
+    }
+   ],
+   "final": [
+    {
+     "text": "A lamp draws 0.5 A at 230 V. How many watts is that?",
+     "kind": "number",
+     "right": 115,
+     "within": 0.5,
+     "unit": "W",
+     "why": "230 times 0.5."
+    },
+    {
+     "text": "You open the switch. What happens to the electrons?",
+     "kind": "one",
+     "options": [
+      "They stop where they are",
+      "They run out of the wire",
+      "They go back to the battery",
+      "They disappear"
+     ],
+     "right": 0,
+     "why": "The wire stays full of them. They only stop moving."
+    },
+    {
+     "text": "Twice the voltage at the same resistance. The current is …",
+     "kind": "one",
+     "options": [
+      "Twice as large",
+      "Half as large",
+      "The same",
+      "Four times as large"
+     ],
+     "right": 0,
+     "why": "V = I × R. If R stays, I grows together with V."
+    },
+    {
+     "text": "Which are good reasons for a fuse to blow?",
+     "kind": "many",
+     "options": [
+      "Two heaters on one cord",
+      "Live and neutral touch each other",
+      "The lamp is switched off",
+      "It is hot outside"
+     ],
+     "right": [
+      0,
+      1
+     ],
+     "why": "Both let much more current through than the cable is made for."
+    },
+    {
+     "text": "Which wire is brown?",
+     "kind": "word",
+     "right": [
+      "live",
+      "live wire",
+      "the live"
+     ],
+     "why": "And blue is neutral, green and yellow is earth."
+    },
+    {
+     "text": "The metal body of a washing machine is connected to …",
+     "kind": "one",
+     "options": [
+      "The earth wire",
+      "The live wire",
+      "The neutral wire",
+      "Nothing"
+     ],
+     "right": 0,
+     "why": "So that a fault makes the fuse blow, and not somebody's heart stop."
+    },
+    {
+     "text": "A fridge draws 100 W on average. How many kilowatt-hours does it use in 10 days?",
+     "kind": "number",
+     "right": 24,
+     "within": 0.1,
+     "unit": "kWh",
+     "why": "0.1 kW times 240 hours."
+    },
+    {
+     "text": "Why is there copper in the walls and not iron?",
+     "kind": "one",
+     "options": [
+      "It resists the current less",
+      "It is cheaper",
+      "It is harder",
+      "It does not conduct"
+     ],
+     "right": 0,
+     "why": "Less resistance means less heat in the wall."
+    }
+   ]
+  },
+  {
+   "slug": "patterns",
+   "title": "Patterns with compass and ruler",
+   "line": "From one circle to a wall full of stars.",
+   "teacher": 0,
+   "pass": 70,
+   "heard": 80,
+   "slots": [
+    [
+     2,
+     1080,
+     60
+    ]
+   ],
+   "lessons": [
+    {
+     "title": "Only a circle and a ruler",
+     "body": "The people who laid the tiles of old mosques and palaces had no tables with numbers and no computers. They had a cord, a straight piece of wood and a lot of patience. Everything in this course is drawn in the same way: with a compass and a ruler *without* any numbers on it.\n\n# A right angle from nothing\n- Draw a line, and mark two points on it.\n- Put the compass into the first point and draw a circle that reaches beyond the middle.\n- Do the same from the second point, without changing the compass.\n- The two circles cross at two places. Join them with the ruler.\n\nThe new line cuts the first one exactly in the middle, and at a right angle. Nobody has measured anything.\n\n= Two circles of the same size give you the middle and a right angle.\n\nWhy is it right? Both crossings are just as far from the first point as from the second one. All places with this property lie on one line, and this line has to go through the middle.\n",
+     "questions": [
+      {
+       "text": "How do you halve a line without measuring?",
+       "kind": "order",
+       "items": [
+        "Put the compass into one end",
+        "Draw a circle that reaches beyond the middle",
+        "Draw the same circle from the other end",
+        "Join the two crossings with the ruler"
+       ],
+       "why": "The compass must not change between the two circles. That is the whole secret."
+      },
+      {
+       "text": "What do you get together with the middle?",
+       "kind": "one",
+       "options": [
+        "A right angle",
+        "A square",
+        "A star",
+        "A longer line"
+       ],
+       "right": 0,
+       "why": "The line through the two crossings always stands upright on the first one."
+      },
+      {
+       "text": "What happens if the circles are too small?",
+       "kind": "one",
+       "options": [
+        "They do not cross",
+        "The angle is wrong",
+        "The middle is wrong",
+        "Nothing, it works as well"
+       ],
+       "right": 0,
+       "why": "They have to reach beyond the middle, or there is no crossing to join."
+      }
+     ]
+    },
+    {
+     "title": "The star with eight points",
+     "body": "Draw a circle. Cut it into four with two lines at right angles, and into eight with two more in between. Now you have eight points on the circle, all at the same distance.\n\n! 1 | Circle, first square, second square. What both have in common is the star.\n\nJoin every *second* point: 1, 3, 5, 7. That is a square. Then the others: 2, 4, 6, 8. That is the same square, turned by 45 degrees. Take the outline of both together, and there is the star. In Arabic it is called *khatam*, the seal. You find it from Spain to India.\n\n= Two squares, one of them turned by 45 degrees.\n\n# Look at the corners\nEvery point of the star is a corner of a square, so it has 90 degrees. The corners that point inwards have 225 degrees on the outside of the star. Remember this number, because in the next lesson these stars have to fit together.\n",
+     "script": "star",
+     "questions": [
+      {
+       "text": "How many degrees are there between two neighbours of the eight points, seen from the middle?",
+       "kind": "number",
+       "right": 45,
+       "within": 0,
+       "unit": "°",
+       "why": "A full turn is 360 degrees, and 360 divided by 8 is 45."
+      },
+      {
+       "text": "Which angle has a point of the star?",
+       "kind": "one",
+       "options": [
+        "90 degrees",
+        "45 degrees",
+        "60 degrees",
+        "135 degrees"
+       ],
+       "right": 0,
+       "why": "It is a corner of one of the two squares, and nobody has changed that."
+      },
+      {
+       "text": "What is the star called in Arabic?",
+       "kind": "word",
+       "right": [
+        "khatam",
+        "khatim",
+        "chatam",
+        "seal"
+       ],
+       "why": "It means seal. The same shape is known as the star of the Prophet Solomon's seal in old books, with six or with eight points."
+      }
+     ]
+    },
+    {
+     "title": "Star and cross",
+     "body": "Put eight-pointed stars next to each other so that their points touch, up and down, left and right. There is a gap between four of them. The gap is not just any shape. It is a cross with four pointed arms, always the same one.\n\n! 2 | One of the oldest tile patterns there is. Whole walls were covered with it in Iran in the 13th century.\n\nOnly two kinds of tiles, and the wall has no holes. It does not matter how large it is.\n\n# Why it fits\nAt every point where two stars touch, the angles have to make a full turn. The two star points bring 90 degrees each. That makes 180. What is left, another 180, goes to two arms of the crosses with 90 degrees each.\n\n= Around every point: 90 + 90 + 90 + 90 = 360.\n\nThe potters liked this pattern because the tiles hold each other. And if one breaks, there is only one other shape it can be.\n",
+     "questions": [
+      {
+       "text": "How many different shapes of tiles does this pattern need?",
+       "kind": "number",
+       "right": 2,
+       "within": 0,
+       "unit": "",
+       "why": "Stars and crosses, and nothing else."
+      },
+      {
+       "text": "How many degrees do all angles around one point have together?",
+       "kind": "number",
+       "right": 360,
+       "within": 0,
+       "unit": "°",
+       "why": "A full turn. If there is less, you see a gap, and if there is more, a tile does not fit."
+      },
+      {
+       "text": "What lies between four stars?",
+       "kind": "one",
+       "options": [
+        "A cross with pointed arms",
+        "A square",
+        "Another star, smaller",
+        "A hole for the mortar"
+       ],
+       "right": 0,
+       "why": "It is exactly the shape that the stars leave free."
+      }
+     ]
+    },
+    {
+     "title": "Which shapes fill a floor",
+     "body": "Can you cover a floor with only one kind of tile, all sides of it the same length and all corners the same? With squares, of course. With what else?\n\nAt every corner the tiles have to make 360 degrees together. So the angle of the tile has to go into 360 without a rest.\n\n- Triangle: 60 degrees. Six of them make 360.\n- Square: 90 degrees. Four of them.\n- Hexagon: 120 degrees. Three of them.\n- Pentagon: 108 degrees. Three make 324, and there is a gap. Four are too many.\n\n= Only three regular shapes fill a floor alone: triangle, square and hexagon.\n\n# With two it gets interesting\nAn octagon has corners of 135 degrees. Two of them make 270, and 90 are missing, which is the corner of a square. So octagons and small squares fill a floor together. Look down in old houses, it is one of the most common floors in the world.\n",
+     "questions": [
+      {
+       "text": "Which regular shapes fill a floor alone?",
+       "kind": "many",
+       "options": [
+        "Triangle",
+        "Square",
+        "Hexagon",
+        "Pentagon",
+        "Octagon"
+       ],
+       "right": [
+        0,
+        1,
+        2
+       ],
+       "why": "Their angles, 60, 90 and 120 degrees, go into 360 without a rest."
+      },
+      {
+       "text": "The corner of a pentagon has 108 degrees. Three of them meet. How large is the gap?",
+       "kind": "number",
+       "right": 36,
+       "within": 0,
+       "unit": "°",
+       "why": "360 less 324."
+      },
+      {
+       "text": "Which shape do you need between octagons?",
+       "kind": "one",
+       "options": [
+        "Small squares",
+        "Triangles",
+        "Hexagons",
+        "None, they fit alone"
+       ],
+       "right": 0,
+       "why": "Two octagons leave 90 degrees at every corner."
+      }
+     ]
+    },
+    {
+     "title": "Take away the lines",
+     "body": "In a finished pattern nobody sees how it was made. That is part of the game: first there is a grid of simple shapes, then the pattern is drawn over it, and at the end the grid is taken away.\n\n# How to do it\n- Draw a floor of octagons and squares.\n- Mark the middle of every side.\n- From every middle, draw two lines into each shape, always at the same angle, like light that is thrown back from a mirror.\n- Where two lines meet, they stop.\n- Take away the octagons and squares.\n\nWhat is left are ribbons that run through the whole wall. Change the angle, and the same grid gives you a completely different pattern: flat angles give fat stars, steep angles give thin ones.\n\n= One grid, one angle, and a whole wall follows from it.\n\nThe masters kept the grids secret. In a scroll from the 15th century that is now in Istanbul you can still see them. The grid is scratched into the paper without ink, so that only somebody who holds it against the light finds it.\n",
+     "questions": [
+      {
+       "text": "What comes first?",
+       "kind": "order",
+       "items": [
+        "Draw a floor of simple shapes",
+        "Mark the middle of every side",
+        "Draw two lines from every middle",
+        "Take away the first shapes"
+       ],
+       "why": "The grid carries the pattern, and then it goes."
+      },
+      {
+       "text": "You keep the grid and change the angle. What happens?",
+       "kind": "one",
+       "options": [
+        "You get another pattern",
+        "Nothing",
+        "The pattern has holes",
+        "The grid does not fit any more"
+       ],
+       "right": 0,
+       "why": "Every angle gives a pattern of its own, and all of them fit, because the lines still meet in the middle of the sides."
+      },
+      {
+       "text": "From where do the lines start?",
+       "kind": "one",
+       "options": [
+        "From the middle of every side",
+        "From the corners",
+        "From the middle of every shape",
+        "From anywhere"
+       ],
+       "right": 0,
+       "why": "Two neighbours share a side, so a line that ends in its middle goes on in the next shape."
+      }
+     ]
+    }
+   ],
+   "final": [
+    {
+     "text": "Into how many equal parts is the circle cut for the star with eight points?",
+     "kind": "number",
+     "right": 8,
+     "within": 0,
+     "unit": "",
+     "why": "Two lines for four, and two more for eight."
+    },
+    {
+     "text": "You join every third of the eight points instead of every second. You get …",
+     "kind": "one",
+     "options": [
+      "A star with longer points",
+      "The same star",
+      "A square",
+      "An octagon"
+     ],
+     "right": 0,
+     "why": "This one can be drawn in a single line without lifting the pen."
+    },
+    {
+     "text": "How many degrees has a corner of a regular hexagon?",
+     "kind": "number",
+     "right": 120,
+     "within": 0,
+     "unit": "°",
+     "why": "Three of them make a full turn."
+    },
+    {
+     "text": "Compass and ruler. Which of these can you not do with them?",
+     "kind": "one",
+     "options": [
+      "Cut a circle into seven equal parts exactly",
+      "Halve a line",
+      "Draw a right angle",
+      "Draw a square"
+     ],
+     "right": 0,
+     "why": "It has been proved that it cannot be done. The masters used a good approximation instead."
+    },
+    {
+     "text": "Which angles can meet at one point of a floor without a gap?",
+     "kind": "many",
+     "options": [
+      "135 + 135 + 90",
+      "120 + 120 + 120",
+      "108 + 108 + 108",
+      "90 + 90 + 90"
+     ],
+     "right": [
+      0,
+      1
+     ],
+     "why": "Both make 360."
+    },
+    {
+     "text": "What belongs together?",
+     "kind": "pairs",
+     "left": [
+      "Triangle",
+      "Square",
+      "Hexagon",
+      "Octagon"
+     ],
+     "right": [
+      "60 degrees",
+      "90 degrees",
+      "120 degrees",
+      "135 degrees"
+     ],
+     "why": "The more corners, the closer it gets to a circle, and to 180 degrees."
+    },
+    {
+     "text": "Tap on one of the crosses in the large pattern.",
+     "kind": "place",
+     "chart": "patterns",
+     "x": 50,
+     "y": 71,
+     "within": 7,
+     "why": "It lies between four stars."
+    },
+    {
+     "text": "Why do the lines of a pattern go on from one tile to the next?",
+     "kind": "one",
+     "options": [
+      "They end in the middle of the sides",
+      "The tiles are glued",
+      "They are drawn afterwards",
+      "All tiles are the same"
+     ],
+     "right": 0,
+     "why": "Both tiles have the same side, and so the same middle."
+    }
+   ]
+  },
+  {
+   "slug": "bread",
+   "title": "Bread",
+   "line": "Flour, water, salt and somebody who can wait.",
+   "teacher": 3,
+   "pass": 70,
+   "heard": 80,
+   "slots": [
+    [
+     5,
+     600,
+     60
+    ]
+   ],
+   "lessons": [
+    {
+     "title": "Flour, water and a net",
+     "body": "Mix flour with water and do nothing for ten minutes. Then pull at the dough. It is no longer a paste. It stretches, and it goes back a little. Something has happened in it without you.\n\nIn wheat there are two proteins that do nothing as long as they are dry. In water they find each other and make long, elastic threads. This is *gluten*. When you knead, you pull these threads into a net.\n\n= The net holds the gas. Without it, bread stays flat.\n\nThis is why bread of rice or maize crumbles: these grains have no gluten.\n\n# How much water?\nBakers count everything in percent *of the flour*. If a recipe says 65 percent water, it means 650 grams of water for a kilogram of flour.\n\n- 55 percent: firm, for rolls that keep their shape.\n- 65 percent: an everyday loaf.\n- 80 percent: sticks to everything, and gives large holes.\n",
+     "questions": [
+      {
+       "text": "You have 400 g of flour and want 70 percent water. How many grams of water?",
+       "kind": "number",
+       "right": 280,
+       "within": 1,
+       "unit": "g",
+       "why": "400 times 0.7. The percent are always of the flour."
+      },
+      {
+       "text": "What does kneading do?",
+       "kind": "one",
+       "options": [
+        "It pulls the gluten into a net",
+        "It warms the yeast",
+        "It makes the flour finer",
+        "It takes the air out"
+       ],
+       "right": 0,
+       "why": "The net is what holds the bubbles later."
+      },
+      {
+       "text": "Why does bread of maize crumble?",
+       "kind": "one",
+       "options": [
+        "It has no gluten",
+        "It has too much water",
+        "Maize is yellow",
+        "It needs more salt"
+       ],
+       "right": 0,
+       "why": "Without a net, nothing holds together."
+      }
+     ]
+    },
+    {
+     "title": "What the yeast does",
+     "body": "Yeast is alive. One gram of it is some ten billion tiny fungi, each of them one single cell. They eat sugar, and they give back two things: *alcohol*, which flies away in the oven, and *carbon dioxide*, a gas.\n\n! 2 | Yeast under the microscope. A new cell grows out of the old one like a bud.\n\nThey find the sugar in the flour. Enzymes cut the starch into pieces that are small enough for them. The gas cannot get out, because the gluten holds it. So the dough rises.\n\n# Everything depends on warmth\n! 4 | From the fridge to the oven.\n\n- At 4 degrees yeast sleeps, but it does not die.\n- Between 25 and 35 degrees it is at its best.\n- At 55 degrees it is dead. Water from the kettle kills it before it has begun.\n\n= Too cold is only slow. Too hot is the end.\n\nSalt slows it down as well. Do not leave it out, though. Without salt the dough tears, and the bread tastes of nothing.\n",
+     "questions": [
+      {
+       "text": "What does yeast make out of sugar?",
+       "kind": "many",
+       "options": [
+        "Carbon dioxide",
+        "Alcohol",
+        "Oxygen",
+        "Salt"
+       ],
+       "right": [
+        0,
+        1
+       ],
+       "why": "The gas makes the dough rise, and the alcohol evaporates in the oven."
+      },
+      {
+       "text": "You have used water of 70 degrees. What will happen?",
+       "kind": "one",
+       "options": [
+        "Nothing, the yeast is dead",
+        "The dough rises faster",
+        "The dough rises at night",
+        "The bread gets darker"
+       ],
+       "right": 0,
+       "why": "Above 55 degrees it does not survive."
+      },
+      {
+       "text": "Tap on the part of the scale in which yeast likes it best.",
+       "kind": "place",
+       "chart": "bread",
+       "x": 86,
+       "y": 57,
+       "within": 8,
+       "why": "Between 25 and 35 degrees, a warm kitchen."
+      }
+     ]
+    },
+    {
+     "title": "Why dough has to wait",
+     "body": "You could bake the dough at once. You would get a brick. Two things need time.\n\nThe first one is the *gas*. In a warm kitchen a dough doubles in one to two hours.\n\n! 3 | The same jar at the beginning, after one hour and after two.\n\nThe second one is the *taste*. It comes from acids and other things that yeast and bacteria make on the side, slowly. This is why many bakers put the dough into the fridge for a night. The yeast almost stops, the others go on working, and the next day the bread smells of something.\n\n= Warm and quick gives volume. Cold and slow gives taste.\n\n# When is it ready?\nPress a floury finger into the dough.\n- The dent jumps back at once: too early.\n- It comes back slowly, and not completely: now.\n- It stays: too late. The net is tired, and the loaf will collapse.\n",
+     "questions": [
+      {
+       "text": "The dent of your finger comes back slowly, but not completely. The dough is …",
+       "kind": "one",
+       "options": [
+        "Ready for the oven",
+        "Too young",
+        "Too old",
+        "Dead"
+       ],
+       "right": 0,
+       "why": "The net is still elastic, and full."
+      },
+      {
+       "text": "Why do bakers put dough into the fridge for a night?",
+       "kind": "one",
+       "options": [
+        "For the taste",
+        "So that it rises faster",
+        "To kill the yeast",
+        "To save flour"
+       ],
+       "right": 0,
+       "why": "The yeast almost sleeps, and slower processes that make the taste go on."
+      },
+      {
+       "text": "What happens first?",
+       "kind": "order",
+       "items": [
+        "Mix flour and water",
+        "Knead",
+        "Let it rise",
+        "Form the loaf",
+        "Bake"
+       ],
+       "why": "And after forming it rests once more, shortly."
+      }
+     ]
+    },
+    {
+     "title": "In the oven",
+     "body": "In the first ten minutes everything happens at once. The bubbles get warm and grow. Water turns into steam and needs a thousand times more room. The yeast works faster than ever before, and dies. The loaf rises by a third. Bakers call it *oven spring*.\n\n! 1 | Outside the crust, inside the crumb. The large holes are where bubbles have joined.\n\nThen the net gets firm, the starch swells, and the form stays as it is.\n\n# Two breads in one\nThe crust gets hotter than 140 degrees, because it is dry. There sugar and protein turn brown together, and hundreds of new smells are born. Inside there is water, so it never gets hotter than 100 degrees. It stays white and soft.\n\n= Brown needs more than 140 degrees. The inside never gets there.\n\nThis is why a baker sprays water into the oven at the beginning. The crust stays soft a little longer, and the loaf can rise before it closes.\n\nAnd when is it done? Knock on its bottom. If it sounds hollow, it is.\n",
+     "questions": [
+      {
+       "text": "Why does the inside of a bread stay white?",
+       "kind": "one",
+       "options": [
+        "The water keeps it below 100 degrees",
+        "It gets no light",
+        "There is no sugar in it",
+        "It has no gluten"
+       ],
+       "right": 0,
+       "why": "Browning begins at about 140 degrees, and wet things do not get that hot."
+      },
+      {
+       "text": "At about how many degrees does the crust begin to brown?",
+       "kind": "number",
+       "right": 140,
+       "within": 12,
+       "unit": "°C",
+       "why": "Then sugar and protein react with each other. It smells wonderful."
+      },
+      {
+       "text": "Why spray water into the oven?",
+       "kind": "one",
+       "options": [
+        "The crust stays soft while the loaf rises",
+        "The bread gets salty",
+        "To cool the oven down",
+        "To feed the yeast"
+       ],
+       "right": 0,
+       "why": "A crust that closes too early tears somewhere else."
+      }
+     ]
+    },
+    {
+     "title": "Flat and hollow",
+     "body": "The oldest breads of the world are flat, and here they still are the most common ones. A round of *khubz* is only a few millimetres thick. It goes into an oven of 400 degrees and more, and comes out after a minute.\n\nWhat happens in this minute is worth watching. Top and bottom get firm almost at once. Between them there is still water. It turns into steam, cannot get out, and blows up the bread like a balloon. Outside it collapses again. What stays is the pocket.\n\n= Thin, very hot, very quick. Then it opens by itself.\n\nIn an oven of 200 degrees this does not work. The steam comes too slowly and finds a way out, and you get a biscuit.\n\n# On the wall\nA *tannour* is an oven of clay with a fire at its bottom. The baker slaps the dough against the hot wall inside. It sticks there, and is taken off before it falls. The wall bakes one side of it, and the fire the other.\n\nIn the Emirates *khameer* is made for breakfast, a round bread with dates in the dough, and often with cardamom.\n",
+     "questions": [
+      {
+       "text": "What makes the pocket in a flat bread?",
+       "kind": "one",
+       "options": [
+        "Steam",
+        "The baker's knife",
+        "Yeast that burns",
+        "Oil"
+       ],
+       "right": 0,
+       "why": "The water between top and bottom boils and blows it up."
+      },
+      {
+       "text": "What does a flat bread need for the pocket?",
+       "kind": "many",
+       "options": [
+        "A very hot oven",
+        "A thin, even dough",
+        "A long time in the oven",
+        "A cold oven at the beginning"
+       ],
+       "right": [
+        0,
+        1
+       ],
+       "why": "Everything has to happen within a minute."
+      },
+      {
+       "text": "What is the clay oven called, on whose wall the bread sticks?",
+       "kind": "word",
+       "right": [
+        "tannour",
+        "tandoor",
+        "tannur",
+        "tanour",
+        "tandoori"
+       ],
+       "why": "The word is more than four thousand years old, and in India it is a tandoor."
+      }
+     ]
+    }
+   ],
+   "final": [
+    {
+     "text": "A dough has 1,000 g of flour and 720 g of water. How many percent water is that?",
+     "kind": "number",
+     "right": 72,
+     "within": 0.5,
+     "unit": "%",
+     "why": "Always counted by the flour."
+    },
+    {
+     "text": "Which gas makes the dough rise?",
+     "kind": "one",
+     "options": [
+      "Carbon dioxide",
+      "Oxygen",
+      "Nitrogen",
+      "Steam alone"
+     ],
+     "right": 0,
+     "why": "It comes from the yeast."
+    },
+    {
+     "text": "From cold to hot.",
+     "kind": "order",
+     "items": [
+      "Yeast sleeps",
+      "Yeast is at its best",
+      "Yeast dies",
+      "Water boils",
+      "The crust turns brown"
+     ],
+     "why": "4, 30, 55, 100 and 140 degrees."
+    },
+    {
+     "text": "Your dough has not risen after two hours in a cold kitchen. What do you do?",
+     "kind": "one",
+     "options": [
+      "Wait longer or put it somewhere warm",
+      "Throw it away",
+      "Add boiling water",
+      "Add more salt"
+     ],
+     "right": 0,
+     "why": "Cold is only slow."
+    },
+    {
+     "text": "What comes from the gluten?",
+     "kind": "many",
+     "options": [
+      "The dough can be stretched",
+      "The gas stays inside",
+      "The bread gets brown",
+      "The bread tastes salty"
+     ],
+     "right": [
+      0,
+      1
+     ],
+     "why": "It is a net, and nothing else."
+    },
+    {
+     "text": "You knock on the bottom of a loaf and it sounds hollow. It is …",
+     "kind": "one",
+     "options": [
+      "Done",
+      "Still wet inside",
+      "Burnt",
+      "Too old"
+     ],
+     "right": 0,
+     "why": "The water is gone, and air is where it was."
+    },
+    {
+     "text": "What belongs together?",
+     "kind": "pairs",
+     "left": [
+      "Crust",
+      "Crumb",
+      "Fridge",
+      "Oven for flat bread"
+     ],
+     "right": [
+      "Above 140 degrees",
+      "Below 100 degrees",
+      "About 4 degrees",
+      "400 degrees and more"
+     ],
+     "why": "Four places in the life of a bread."
+    },
+    {
+     "text": "What happens to the alcohol in the dough?",
+     "kind": "one",
+     "options": [
+      "It evaporates in the oven",
+      "It stays in the bread",
+      "The yeast eats it",
+      "There is none"
+     ],
+     "right": 0,
+     "why": "It is gone long before the bread is done."
+    }
+   ]
+  },
+  {
+   "slug": "sound",
+   "title": "Strings and sound",
+   "line": "What an oud does to the air, and what the air does to us.",
+   "teacher": 4,
+   "pass": 70,
+   "heard": 80,
+   "slots": [
+    [
+     3,
+     1080,
+     45
+    ]
+   ],
+   "lessons": [
+    {
+     "title": "What a string does to the air",
+     "body": "Pluck a string and look at it closely. It goes to and fro so fast that you see two strings, and a blur between them. Every time it moves forward, it pushes the air in front of it together. Every time it goes back, the air gets thinner. These pushes run through the room, one after the other, until they reach you.\n\n! 3 | Many pushes in a second sound high, few sound low. Strong ones are loud, weak ones are soft.\n\n# Counting pushes\nHow often it goes to and fro in a second is called the *frequency*, measured in hertz (Hz). The note A, by which an orchestra tunes, has 440 Hz.\n\n= Young people hear from about 20 to 20,000 Hz. With the years the highest notes get lost.\n\n# How fast?\nIn warm air sound travels about 343 metres in a second. Light is almost a million times faster. This is why you see the lightning first. Count the seconds until the thunder and divide them by three: that is how many kilometres it is away.\n",
+     "questions": [
+      {
+       "text": "You see lightning, and hear the thunder nine seconds later. How many kilometres is it away?",
+       "kind": "number",
+       "right": 3,
+       "within": 0.2,
+       "unit": "km",
+       "why": "Sound needs about three seconds for a kilometre."
+      },
+      {
+       "text": "What makes a note higher?",
+       "kind": "one",
+       "options": [
+        "More vibrations in a second",
+        "Stronger vibrations",
+        "A larger room",
+        "More air"
+       ],
+       "right": 0,
+       "why": "Stronger vibrations make it louder, but not higher."
+      },
+      {
+       "text": "In which unit do we count vibrations per second?",
+       "kind": "word",
+       "right": [
+        "hertz",
+        "Hz"
+       ],
+       "why": "Named after Heinrich Hertz, who worked with radio waves."
+      }
+     ]
+    },
+    {
+     "title": "One string, many notes",
+     "body": "Press your finger on the middle of a string, so that only half of it can move. It moves twice as fast, and you hear the same note again, only higher. This distance is called an *octave*.\n\n! 1 | One string, five ways to move. All of them happen at the same time.\n\n= Half the length, twice the frequency.\n\nThe Greeks and later the Arab scholars found that simple parts sound good together. Two thirds of the string give a *fifth*, three quarters a *fourth*. Al-Farabi, who played the oud himself, wrote whole books about it in the tenth century.\n\n# Three ways to a higher note\n- Make the string *shorter*, with your finger.\n- Pull it *tighter*, with the peg. For twice the frequency you need four times the tension.\n- Take a *thinner* one.\n\nAn oud has all three: five pairs of strings and a single one, from thick to thin, with pegs to tune them and a neck without any frets.\n",
+     "script": "string",
+     "questions": [
+      {
+       "text": "A string gives 220 Hz. You halve its length. How many hertz do you hear?",
+       "kind": "number",
+       "right": 440,
+       "within": 1,
+       "unit": "Hz",
+       "why": "Half the length, twice the frequency."
+      },
+      {
+       "text": "What makes a string sound higher?",
+       "kind": "many",
+       "options": [
+        "Pulling it tighter",
+        "Making it shorter",
+        "Taking a thicker one",
+        "Plucking it harder"
+       ],
+       "right": [
+        0,
+        1
+       ],
+       "why": "A thick string is slow, and plucking harder only makes it louder."
+      },
+      {
+       "text": "Where do you put the finger for a fifth?",
+       "kind": "one",
+       "options": [
+        "So that two thirds of the string can move",
+        "In the middle",
+        "So that a tenth can move",
+        "At the very end"
+       ],
+       "right": 0,
+       "why": "Two thirds of the length make one and a half times the frequency."
+      }
+     ]
+    },
+    {
+     "title": "The colour of a sound",
+     "body": "A flute and an oud play the same note, just as loud. You hear at once which is which, also with closed eyes. How?\n\nA string never moves in one way only. It swings as a whole, and at the same time in two halves, in three thirds, in four quarters. Every one of these gives a note of its own, two times, three times, four times as high. They are called *overtones*. We do not hear them one by one. We hear them as the colour of the sound.\n\n= The lowest one gives the note. The others give the colour.\n\n# Try it on a string\nTouch it *very lightly* in the middle while it sounds, and take the finger away. The note jumps up an octave. You have stopped everything that needs the middle to move, and left everything that stands still there.\n\nAn oud is plucked near the bridge or closer to the middle. Near the bridge the sound is sharp and bright, because more overtones are in it. In the middle it is round and soft.\n",
+     "questions": [
+      {
+       "text": "Two instruments play the same note equally loud. What is different?",
+       "kind": "one",
+       "options": [
+        "The mix of the overtones",
+        "The frequency of the lowest one",
+        "The speed of the sound",
+        "Nothing at all"
+       ],
+       "right": 0,
+       "why": "The lowest one is the note, and that is the same."
+      },
+      {
+       "text": "A string gives 100 Hz. What is the frequency of its third way to move, in three thirds?",
+       "kind": "number",
+       "right": 300,
+       "within": 1,
+       "unit": "Hz",
+       "why": "Three times the lowest one."
+      },
+      {
+       "text": "Where do you pluck for a bright sound?",
+       "kind": "one",
+       "options": [
+        "Near the bridge",
+        "In the middle",
+        "It makes no difference",
+        "On the neck"
+       ],
+       "right": 0,
+       "why": "There you wake up more of the high overtones."
+      }
+     ]
+    },
+    {
+     "title": "The body makes it loud",
+     "body": "Stretch a string between two nails in a wall and pluck it. You hear almost nothing. A string is thin and cuts through the air like a wire through soft cheese. It cannot push much of it.\n\n! 2 | The oud. Its belly is made of thin strips of wood, bent over heat and glued side by side.\n\nSo the string gets help. It presses on the *bridge*, and the bridge shakes the *top*, a plate of spruce that is not even two millimetres thick. The top is large, and it moves a lot of air. The hollow body behind it does the same as the air in a bottle when you blow over it, and makes the low notes stronger.\n\n= The string gives the note. The top makes it loud.\n\n# Nothing is free\nBecause the top takes energy out of the string, the note does not last long. An electric guitar has a heavy body that takes almost nothing, so its strings sound for a long time. But without an amplifier you hardly hear them.\n\nThe *rose* in the top is not only an ornament. It lets the air in the body move in and out.\n",
+     "questions": [
+      {
+       "text": "What moves most of the air when an oud is played?",
+       "kind": "one",
+       "options": [
+        "The wooden top",
+        "The string",
+        "The neck",
+        "The pegs"
+       ],
+       "right": 0,
+       "why": "It is large and thin. The string alone cuts through the air and moves almost none of it."
+      },
+      {
+       "text": "Tap on the bridge, where the strings are tied to the top.",
+       "kind": "place",
+       "chart": "sound",
+       "x": 41,
+       "y": 74,
+       "within": 6,
+       "why": "Here the string hands its movement over to the wood."
+      },
+      {
+       "text": "Why does a plucked oud fall silent sooner than an electric guitar?",
+       "kind": "one",
+       "options": [
+        "The top takes the energy out of the strings",
+        "Its strings are shorter",
+        "It is made of wood",
+        "It has more strings"
+       ],
+       "right": 0,
+       "why": "What you hear is this energy. The louder it is, the sooner it is used up."
+      }
+     ]
+    },
+    {
+     "title": "Notes between the keys",
+     "body": "On a piano an octave is cut into twelve equal steps. Every key is about six percent higher than the one before. That is practical, because one can begin a song on every key.\n\nBut nobody says that there have to be twelve. In Arabic music there are notes *between* the keys. The third note of maqam Rast lies between E flat and E. On a piano it is simply not there. To an ear that has grown up with it, it is not out of tune at all. It is home.\n\n= A step on the piano: 100 cents. The step in Rast that a piano does not have: about 150.\n\n# Why the oud has no frets\nOn a guitar small metal bars decide where the notes are. An oud has a smooth neck. The finger decides, and it can go a little higher when the melody rises and a little lower when it falls.\n\nA *maqam* is more than a scale. It tells you with which notes to begin, where to rest, and which way to take to the next one.\n",
+     "questions": [
+      {
+       "text": "Into how many steps does a piano cut the octave?",
+       "kind": "number",
+       "right": 12,
+       "within": 0,
+       "unit": "",
+       "why": "Seven white keys and five black ones."
+      },
+      {
+       "text": "Why can an oud play notes that a piano does not have?",
+       "kind": "one",
+       "options": [
+        "Its neck has no frets",
+        "Its strings are thicker",
+        "It is older",
+        "It is quieter"
+       ],
+       "right": 0,
+       "why": "The finger can stand anywhere on the string."
+      },
+      {
+       "text": "What is a mode of Arabic music called, like Rast or Bayati?",
+       "kind": "word",
+       "right": [
+        "maqam",
+        "maqaam",
+        "makam",
+        "maqam rast"
+       ],
+       "why": "The plural is maqamat. There are dozens of them."
+      }
+     ]
+    }
+   ],
+   "final": [
+    {
+     "text": "A string of 60 cm gives 200 Hz. How long is it for 400 Hz?",
+     "kind": "number",
+     "right": 30,
+     "within": 0.5,
+     "unit": "cm",
+     "why": "Half the length, twice the frequency."
+    },
+    {
+     "text": "Sound cannot travel through …",
+     "kind": "one",
+     "options": [
+      "Empty space",
+      "Water",
+      "Steel",
+      "Air"
+     ],
+     "right": 0,
+     "why": "There has to be something that can be pushed together."
+    },
+    {
+     "text": "How many times tighter do you pull a string for one octave?",
+     "kind": "one",
+     "options": [
+      "Four times",
+      "Twice",
+      "Three times",
+      "Ten times"
+     ],
+     "right": 0,
+     "why": "The frequency grows with the square root of the tension."
+    },
+    {
+     "text": "From low to high.",
+     "kind": "order",
+     "items": [
+      "The hum of a large bus",
+      "A man speaking",
+      "The A of an orchestra",
+      "The whistle of a kettle"
+     ],
+     "why": "About 60, 120, 440 and 3,000 Hz."
+    },
+    {
+     "text": "What does the body of an oud do?",
+     "kind": "many",
+     "options": [
+      "It makes the sound louder",
+      "It makes the low notes stronger",
+      "It makes the note higher",
+      "It makes the strings last longer"
+     ],
+     "right": [
+      0,
+      1
+     ],
+     "why": "The note comes from the string alone, and it falls silent sooner."
+    },
+    {
+     "text": "You touch a sounding string lightly in the middle. You hear …",
+     "kind": "one",
+     "options": [
+      "The octave",
+      "The same note",
+      "A fifth lower",
+      "Nothing"
+     ],
+     "right": 0,
+     "why": "Everything that needs the middle to move stops."
+    },
+    {
+     "text": "How many metres does sound travel in two seconds?",
+     "kind": "number",
+     "right": 686,
+     "within": 25,
+     "unit": "m",
+     "why": "About 343 metres in one."
+    },
+    {
+     "text": "What belongs together?",
+     "kind": "pairs",
+     "left": [
+      "Octave",
+      "Fifth",
+      "Fourth"
+     ],
+     "right": [
+      "1/2 of the string",
+      "2/3 of the string",
+      "3/4 of the string"
+     ],
+     "why": "Simple parts sound good together."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "title": "Why a fuse blows",
+ "long": 204897,
+ "cues": [
+  {
+   "at": 43140,
+   "hard": 2
+  },
+  {
+   "at": 79500,
+   "mind": {
+    "first": [
+     4,
+     2.6,
+     3.4
+    ],
+    "second": [
+     0.8,
+     0.7,
+     9
+    ],
+    "reasons": [
+     "The smaller the fuse, the safer it is.",
+     "Five sounds like enough for a kettle.",
+     "It draws ten, so the others would blow at once."
+    ]
+   }
+  },
+  {
+   "at": 79500,
+   "teacher": {
+    "vote": {
+     "text": "A kettle of 2,300 watts, at 230 volts. Which fuse belongs in its plug?",
+     "options": [
+      "3 A",
+      "5 A",
+      "13 A"
+     ],
+     "right": 2
+    }
+   }
+  },
+  {
+   "at": 101340,
+   "teacher": "talk"
+  },
+  {
+   "at": 125060,
+   "teacher": "again"
+  },
+  {
+   "at": 138420,
+   "teacher": "shut"
+  },
+  {
+   "at": 145640,
+   "speaks": {
+    "voice": 1,
+    "hand": 3500,
+    "long": 5300
+   }
+  },
+  {
+   "at": 172495,
+   "hard": 1.2
+  },
+  {
+   "at": 184997,
+   "ask": "Is it the same with the switches in the box at home?"
+  }
+ ]
+}

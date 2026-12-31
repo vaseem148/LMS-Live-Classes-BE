@@ -1,0 +1,72 @@
+{
+ "title": "The star with eight points",
+ "long": 188595,
+ "cues": [
+  {
+   "at": 46700,
+   "hard": 1.4
+  },
+  {
+   "at": 63780,
+   "mind": {
+    "first": [
+     4.6,
+     2.6,
+     2.8
+    ],
+    "second": [
+     1,
+     9,
+     1
+    ],
+    "reasons": [
+     "There are four stars around it, so it has four sides.",
+     "The points of the stars cut into it from four sides.",
+     "It looks like the star itself, only smaller."
+    ]
+   }
+  },
+  {
+   "at": 63780,
+   "teacher": {
+    "vote": {
+     "text": "A wall is full of these stars, and they touch with their points. What is the shape of the gap between four of them?",
+     "options": [
+      "A square",
+      "A cross",
+      "Another star"
+     ],
+     "right": 1
+    }
+   }
+  },
+  {
+   "at": 87760,
+   "teacher": "talk"
+  },
+  {
+   "at": 109620,
+   "teacher": "again"
+  },
+  {
+   "at": 123420,
+   "teacher": "shut"
+  },
+  {
+   "at": 140605,
+   "speaks": {
+    "voice": 3,
+    "hand": 3500,
+    "long": 2720
+   }
+  },
+  {
+   "at": 154575,
+   "hard": 1.8
+  },
+  {
+   "at": 171255,
+   "ask": "How did they cut the crosses out of clay?"
+  }
+ ]
+}
